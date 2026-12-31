@@ -6,7 +6,7 @@
 
 [模板](practices/backend/template.md) · 接口、领域逻辑、数据库、缓存、消息、后台任务、事务与一致性。
 
-- [事务提交成功后再发送消息](practices/backend/transaction-commit-then-send-message.md) — 提交后发送消息的时机、可靠性边界与 Spring/Outbox 做法。
+- [消息队列](practices/backend/message-queue.md) — 交付语义、幂等与失败处理，含事务提交后发送消息章节。
 
 ## 前端（frontend）
 

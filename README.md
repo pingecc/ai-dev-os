@@ -33,5 +33,5 @@ ai-dev-os/
 ## 使用
 
 - **让 AI 开发：** 要求 AI 先读 `AGENTS.md` 和 `index.md`，查阅相关实践后再开始。
-- **新增实践：** 复制对应领域的 `template.md`，填写后在 `index.md` 登记；状态和维护流程见 `AGENTS.md`。
+- **新增实践：** 复制对应领域的 `template.md`，填写后在 `index.md` 登记；维护流程见 `AGENTS.md`。
 - **优化仓库：** 先按 `VISION.md` 的判据取舍，再按 `AGENTS.md` 的流程执行。

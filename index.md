@@ -34,4 +34,4 @@
 
 ## 登记
 
-新实践放到 `practices/<领域>/<kebab-case>.md`，在对应领域下追加 `- [标题](相对路径) — 一句话摘要`；首个实践替换“暂无”。状态与补充流程见 [AGENTS.md](AGENTS.md)。
+新实践放到 `practices/<领域>/<kebab-case>.md`，在对应领域下追加 `- [标题](相对路径) — 一句话摘要`；首个实践替换“暂无”。补充流程见 [AGENTS.md](AGENTS.md)。

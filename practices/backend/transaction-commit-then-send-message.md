@@ -2,7 +2,6 @@
 
 > 数据库事务写入业务数据后，消息应在提交成功后再发送；`AFTER_COMMIT` 只解决发送时机，不能接受消息丢失时需使用 Transactional Outbox 或事务消息。
 
-- 状态：草稿
 - 最后更新：2026-12-31
 - 关键词：事务、消息、最终一致性、Transactional Outbox、Spring
 
